@@ -7,7 +7,7 @@ This repository holds the website www.efanton.com: `index.html` is the front pag
 (for now it just sends visitors to the planner), and `mainsequencecalc/index.html` is the planner.
 The `CNAME` file tells GitHub Pages the site's address.
 
-The planner page It is built from the
+The planner page is built from the
 private source project `efanton/main-sequence-planner` (`npm run build`), where all
 changes are made and recorded in CHANGELOG.txt. Do not edit `mainsequencecalc/index.html` by hand.
 
