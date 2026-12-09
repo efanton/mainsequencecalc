@@ -1,0 +1,5 @@
+# Lets every search engine read every page, and says where the page list is.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.mainsequencecalc.com/sitemap.xml

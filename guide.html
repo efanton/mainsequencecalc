@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to use - Main Sequence Calculator (unofficial)</title>
+<meta name="description" content="Quick guide to every option in the Main Sequence Calculator: products, rates, belts, recipes, layout and the chain diagram.">
+<link rel="stylesheet" href="site.css">
+<!-- ADSENSE CODE GOES HERE when approved: same line as in the calculator's index.html. -->
+</head>
+<body>
+<header>
+  <span class="title">Main Sequence Calculator</span>
+  <a href="index.html">Calculator</a><a href="guide.html" class="active">How to use</a>
+</header>
+<main>
+<h1>How to use</h1>
+<p>Pick what you want to make, type how many per minute, and the calculator shows every
+machine, belt and raw material the chain needs. You can also start from the other end:
+type how much raw material you have, and it shows how much you can make.</p>
+
+<h2>Top of the page</h2>
+<ul>
+<li><b>Calculator / Recipes</b><br>
+Switch between the calculator and a list of every recipe in the game.</li>
+<li><b>Highest belt you can build</b><br>
+Choose Mk1, Mk2 or Mk3. Every belt count on the page uses this belt.</li>
+<li><b>Add a product</b><br>
+Start typing a product name, pick it from the list, then press Add (or Enter). Add as
+many products as you like; they share one factory.</li>
+<li><b>× on a product</b><br>
+Removes that product.</li>
+<li><b>Clear all</b><br>
+Removes every product and starts again.</li>
+</ul>
+
+<h2>Totals</h2>
+<ul>
+<li><b>Machines, Power</b><br>
+How many machines the whole chain needs, and the power they draw in MW.</li>
+<li><b>Inputs per minute</b><br>
+The raw materials (and anything you chose to bring in) the chain needs each minute.</li>
+<li><b>Output per minute</b><br>
+What the chain makes each minute.</li>
+<li><b>Surplus per minute</b><br>
+By-products and other items left over that the chain doesn't use. Only shown if there are any.</li>
+</ul>
+
+<h2>Layout (two or more products)</h2>
+<ul>
+<li><b>One factory: shared parts pooled, then split</b><br>
+Parts used by several products are made together and shared out. Usually fewer machines.</li>
+<li><b>Separate chain for each product</b><br>
+Each product gets its own complete chain. Simpler to build, but often needs a few more machines.</li>
+<li><b>Comparison table</b><br>
+Shows machines, power and raw materials for both layouts side by side, and what the separate layout costs extra.</li>
+</ul>
+
+<h2>The chain</h2>
+<p>The chain reads left to right: raw inputs on the left, your products on the right.
+Lines show what flows where, with the rate per minute.</p>
+<ul>
+<li><b>Output box (right)</b><br>
+Your product. Type the rate you want per minute, or pick a belt and number of belts.</li>
+<li><b>Step box (middle)</b><br>
+One stage of the chain: the machine, how many you need, and their power. "Last at 50%"
+means the last machine only needs to run half the time.</li>
+<li><b>Input box (left)</b><br>
+Something brought in from outside, such as ore. Type a rate here to work forwards: the
+calculator shows how much product that amount gives you.</li>
+<li><b>🔒 driving</b><br>
+The box you typed in last controls the whole chain. Every other number follows from it.</li>
+<li><b>Recipe</b><br>
+Shown when an item can be made more than one way. Pick the recipe you use, or
+"Supplied (bring in)" to treat the item as an input instead of making it.</li>
+<li><b>Belt × no. of belts</b><br>
+Set a rate by belts instead of typing a number, e.g. two full Mk2 belts. "Last belt 50%
+full" shows when the last belt isn't full.</li>
+</ul>
+
+<h2>Moving around the chain</h2>
+<ul>
+<li><b>− / % / +</b><br>
+Zoom out, back to full size, and zoom in.</li>
+<li><b>Fit</b><br>
+Shrinks the chain to fit the width of the window.</li>
+<li><b>Mouse wheel, drag</b><br>
+The mouse wheel over the chain zooms; drag the background to move around.</li>
+<li><b>Line up each step with the step it feeds (room grid)</b><br>
+Puts each box in the row of the box it feeds, which is closer to how you would lay out
+rooms in the game.</li>
+</ul>
+
+<h2>Recipes tab</h2>
+<ul>
+<li><b>Search items</b><br>
+Find an item, then see every recipe that makes it ("Made by") and every recipe that uses
+it ("Used by"), with machine, cycle time and amounts for one machine.</li>
+</ul>
+
+<h2>Good to know</h2>
+<ul>
+<li><b>Rates are per minute</b><br>
+Every rate on the page is items per minute.</li>
+<li><b>Machines always draw full power</b><br>
+In the game a machine uses its full power whenever it is built, even when idle, so the
+power figures assume that.</li>
+<li><b>Your plan is saved</b><br>
+Your browser remembers your plan for next time. The address in the address bar holds it
+too, so you can bookmark it or send it to a friend.</li>
+<li><b>Check important numbers in game</b><br>
+The figures come from the game files and can be out of date after an update. See
+<a href="about.html#accuracy">Accuracy</a>.</li>
+</ul>
+</main>
+<footer>
+  Unofficial fan-made tool. Not affiliated with or endorsed by Tumbling Dumpling Studio
+  or Mythwright. The Main Sequence name, game data and pictures belong to their owners.
+  <nav class="footer-links">
+    <a href="about.html">About</a> · <a href="privacy.html">Privacy</a> · <a href="contact.html">Contact</a> · <a href="changelog.html">Changelog</a>
+    <a href="#" class="consent-link" hidden>· Privacy and cookie settings</a>
+  </nav>
+</footer>
+<script src="consent-link.js"></script>
+</body>
+</html>

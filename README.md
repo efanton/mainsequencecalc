@@ -1,15 +1,19 @@
-# Main Sequence Planner (published page)
+# Main Sequence Calculator (unofficial)
 
-The live production calculator for the game Main Sequence, shown at
-www.efanton.com/mainsequencecalc.
+A free, unofficial, fan-made production calculator for the game Main Sequence,
+published with the permission of Tumbling Dumpling Studio. Not affiliated with or
+endorsed by Tumbling Dumpling Studio or Mythwright.
 
-This repository holds the website www.efanton.com: `index.html` is the front page
-(for now it just sends visitors to the planner), and `mainsequencecalc/index.html` is the planner.
-The `CNAME` file tells GitHub Pages the site's address.
+This repository is the published website (GitHub Pages):
 
-The planner page is built from the
-private source project `efanton/main-sequence-planner` (`npm run build`), where all
-changes are made and recorded in CHANGELOG.txt. Do not edit `mainsequencecalc/index.html` by hand.
+- `index.html` - the calculator (one self-contained file)
+- `guide.html`, `about.html`, `privacy.html`, `contact.html`, `changelog.html` - text pages
+- `site.css`, `consent-link.js` - shared look and the cookie-settings link
+- `robots.txt`, `sitemap.xml` - for search engines
+- `mainsequencecalc/index.html` - sends old links to the home page
+
+Everything here is built from the private source project `efanton/main-sequence-planner`,
+where all changes are made and recorded. Do not edit these files by hand.
 
 Game data and item/machine pictures come from the game's own files and belong to
-the game's developers.
+their owners; they are used with permission.
